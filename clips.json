@@ -1,7 +1,15 @@
 {
   "chaine": "zakium",
-  "nombre": 259,
+  "nombre": 260,
   "clips": [
+    {
+      "id": "MoistSneakyPresidentTinyFace-xJKIUkzPGUvvoZoJ",
+      "titre": "Trop mimi",
+      "vues": 1,
+      "date": "2026-12-02",
+      "duree": 34,
+      "url": "https://www.twitch.tv/zakium/clip/MoistSneakyPresidentTinyFace-xJKIUkzPGUvvoZoJ"
+    },
     {
       "id": "SeductiveOptimisticMuleBlargNaut--Tl9SXuk073POwE-",
       "titre": "Un moment délicieux ouiiiiiiiiiiiiiiiii",
