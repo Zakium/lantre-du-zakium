@@ -1,11 +1,19 @@
 {
   "chaine": "zakium",
-  "nombre": 260,
+  "nombre": 261,
   "clips": [
+    {
+      "id": "PlacidGlutenFreeWaterMikeHogu-TQwk4Bb4KzpRapIb",
+      "titre": "[enshrouded] on \"chill\" sur de la \"slowrun\" :p avec @kaililou, @smoltom & @cortacouette 💜 (!discord !rs)",
+      "vues": 1,
+      "date": "2026-12-07",
+      "duree": 30,
+      "url": "https://www.twitch.tv/zakium/clip/PlacidGlutenFreeWaterMikeHogu-TQwk4Bb4KzpRapIb"
+    },
     {
       "id": "MoistSneakyPresidentTinyFace-xJKIUkzPGUvvoZoJ",
       "titre": "Trop mimi",
-      "vues": 2,
+      "vues": 3,
       "date": "2026-12-02",
       "duree": 34,
       "url": "https://www.twitch.tv/zakium/clip/MoistSneakyPresidentTinyFace-xJKIUkzPGUvvoZoJ"
@@ -875,14 +883,6 @@
       "url": "https://www.twitch.tv/zakium/clip/CautiousLivelyChickenPeteZaroll-xWBLqg5RQHIJ-NN6"
     },
     {
-      "id": "CautiousLivelyChickenPeteZaroll-xWBLqg5RQHIJ-NN6",
-      "titre": "La petite voix de Zakium",
-      "vues": 1,
-      "date": "2026-06-27",
-      "duree": 24,
-      "url": "https://www.twitch.tv/zakium/clip/CautiousLivelyChickenPeteZaroll-xWBLqg5RQHIJ-NN6"
-    },
-    {
       "id": "SullenBlazingDootKeepo-I-aPIgKpvclLDE2-",
       "titre": "Le Ratau-Renaud",
       "vues": 11,
@@ -977,6 +977,14 @@
       "date": "2026-05-30",
       "duree": 40,
       "url": "https://www.twitch.tv/zakium/clip/ViscousSpikySangTakeNRG-LZGBpUvFYqXAZ3uP"
+    },
+    {
+      "id": "ShyTawdrySrirachaPicoMause-T4O45VYH-lB1_pih",
+      "titre": "Je suis là ! ha non je suis plus lààààà!",
+      "vues": 1,
+      "date": "2026-05-13",
+      "duree": 22,
+      "url": "https://www.twitch.tv/zakium/clip/ShyTawdrySrirachaPicoMause-T4O45VYH-lB1_pih"
     },
     {
       "id": "SuspiciousDoubtfulPigSoonerLater-3Q5Kfdl__cD21XAS",
