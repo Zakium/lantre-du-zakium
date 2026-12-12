@@ -8,6 +8,22 @@
 
 
 const REVIEWS = [
+    {
+    title: "Grr Grr Gnomes",
+    tags: ["Coop", "Aventure", "Physique", "Survie", "Exploration"],
+    paras: [
+      "Le bateau qui devait vous livrer a fait naufrage, et vous devez parcourir les 100 derniers kilomètres qui vous manquent pour arriver à destination ⛵",
+      "C'est un jeu de **coopération chaotique** qui joue beaucoup sur une **physique** chaotique, où vous incarnez des gnomes aux bras qui s'allongent et aux jambes qui repoussent.",
+      "Le jeu marche très bien : on va d'île en île avec notre bateau, dont il faut gérer le carburant, pour récupérer vivres et richesses, afin de se nourrir et de commercer dans les îles safe. Il y a pas mal de choses entre les tribus, les pirates, les calamars géants 🦑 et les PNJ à embaucher !",
+      "Le jeu est fluide, et bon oui, parfois certains objets passent à travers la coque du bateau... C'est aussi parfois ce qui fait le truc de ce genre de jeux, qui n'ont souvent pas vocation à être extrêmement polish et propres. Du moins c'est mon avis.",
+      "Bref, j'ai passé un excellent moment en multi dessus, donc à suivre 🙂",
+      "Sortie du jeu complet : prévue pour le 19 janvier 2027.",
+    ],
+    note: "n4",
+    date: "2026-12-12",
+    steamUrl: "https://store.steampowered.com/app/4900890/Grr_Grr_Gnomes/",
+    image: ""
+  },
               {
     title: "TROLLHEIM: GNOMES",
     tags: ["Survie", "Craft", "Coop", "Fantasy", "Exploration"],
