@@ -8,6 +8,21 @@
 
 
 const REVIEWS = [
+              {
+    title: "TROLLHEIM: GNOMES",
+    tags: ["Survie", "Craft", "Coop", "Fantasy", "Exploration"],
+    paras: [
+      "Vous avez été chassés de votre terre, et êtes contraints, en tant que Gnomes de Midgard, de vous réfugier à Trollheim. Il va falloir explorer et trouver un petit coin où s'installer. Pourquoi pas en haut d'un arbre ? ^^ 🌲",
+      "C'est un jeu de **survie craft**, très classique dans ses composantes et son gameplay, un peu un mélange de **Valheim** (pour le monde) et de **Grounded** (pour l'échelle). Le truc qui est très marqué et qui change vraiment, c'est sa DA et son univers. On joue donc des Gnomes, on peut escalader toutes les surfaces et faire nos maisons en brindilles en haut des arbres. Le monde est généré aléatoirement à chaque partie, avec des grottes à explorer, et ça se joue jusqu'à 8 en **coop**.",
+      "Le jeu a une bonne tête, et dans les trucs qui m'ont l'air sympathiques, on va pouvoir aller sauver d'autres gnomes qui vont passivement produire des ressources dans notre camp si on satisfait certains de leurs besoins 🍄",
+      "La démo était un peu légère. Le jeu est sorti en accès anticipé depuis, j'espère qu'il y aura beaucoup plus de contenu d'ici la 1.0.",
+      "Sortie du jeu complet : en accès anticipé depuis le 7 décembre 2026, version 1.0 pas encore datée.",
+    ],
+    note: "n3",
+    date: "2026-12-12",
+    steamUrl: "https://store.steampowered.com/app/4139890/TROLLHEIM_GNOMES/",
+    image: ""
+  },
             {
     title: "Underkeep",
     tags: ["RPG", "Dungeon Crawler", "Tour par tour", "Rétro", "Fantasy"],
