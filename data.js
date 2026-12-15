@@ -8,6 +8,21 @@
 
 
 const REVIEWS = [
+      {
+    title: "Midgardr",
+    tags: ["Cartes", "City Builder", "Stratégie", "Tour par tour", "Médiéval"],
+    paras: [
+      "Vous êtes un duc et devez réussir à maintenir votre royaume à flot face aux événements 👑 Le jeu a un côté un peu à la **Reigns** sur certains trucs, mais on a un plateau et des cartes : on peut construire des bâtiments sur les cases du plateau et assigner des personnes à son conseil, les **Curtes**.",
+      "J'ai pas trop accroché. Le jeu est très beau, mais du coup je trouve que l'interface est un peu trop chargée, et surtout on est très très dépendant de la **chance** : si t'as pas la bonne main au début, tu peux ne pas avoir l'occaz de remonter, et les événements ont des résultats avec des interprétations très libres, du coup on ne peut pas trop deviner dans quel sens vont aller nos conséquences 😕 Ça, et les situations qui se résolvent sur un jet de dé ou un pile ou face ^^",
+      "Et la démo a raison de mettre en avant le fait que le jeu est beau, mais du coup les animations sont chouettes les premières fois, et puis trop longues quand c'est la 10ème fois ^^ Élégant mais trop chargé (je trouve).",
+      "À voir comment il évolue, manifestement la page parle d'un truc qui va au-delà de ce qu'on imagine du gameplay, à voir 🎲",
+      "Sortie du jeu complet : pas encore de date.",
+    ],
+    note: "n2",
+    date: "2026-12-15",
+    steamUrl: "https://store.steampowered.com/app/3645410/Midgardr/",
+    image: ""
+  },
     {
     title: "Grr Grr Gnomes",
     tags: ["Coop", "Aventure", "Physique", "Survie", "Exploration"],
