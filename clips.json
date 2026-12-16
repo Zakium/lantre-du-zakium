@@ -1,7 +1,15 @@
 {
   "chaine": "zakium",
-  "nombre": 271,
+  "nombre": 272,
   "clips": [
+    {
+      "id": "ChillyJazzyTireTheThing-OWPbAJxoiJ0qzSv9",
+      "titre": "on jou a un truc ! (!discord !rs)",
+      "vues": 1,
+      "date": "2026-12-16",
+      "duree": 30,
+      "url": "https://www.twitch.tv/zakium/clip/ChillyJazzyTireTheThing-OWPbAJxoiJ0qzSv9"
+    },
     {
       "id": "DreamyVibrantBasenjiCclamChamp-NM-AOT2GFdnp_xbq",
       "titre": "[Esoteric EBB] La suite début début du comencement (!discord !rs)",
